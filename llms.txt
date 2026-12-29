@@ -2,13 +2,13 @@
 
 > Muk Ink is an iPhone app for writing English, Korean and Chinese characters with a realistic ink brush, and for painting with ink that spreads in water. Free to use, no sign-up.
 
-Status: not yet released; coming soon to the App Store. Made by Hello Zulab. Contact: hello.zulab@gmail.com
+Status: not yet released; coming soon to the App Store. Contact: hello.zulab@gmail.com
 
 ## Facts
 
 - The same 90 words are ready to write in English, Korean Hangul and Chinese characters, each with four lettering styles. There are 18 short sentences in English and Korean, and you can type words of your own.
 - Draw anything and the ink follows your stroke, then keeps moving. Choose how it spreads and mix any color from the board. No two pictures come out the same.
-- Writing and painting are free, with no subscription. What you pay for is the finished HD image, and the first two are free. Each is a PNG file of 2160×2700 pixels with no watermark, which prints clearly up to 7×9 inches (18×23 cm).
+- Writing and painting are free, with no subscription. What you pay for is the finished HD image, and the first two are free. Each is a PNG file of 2160×2700 pixels with no watermark, which prints clearly up to 7×9 inches (18×23 cm). A transparent version is included.
 - Prices (US): First 2 works: Free, 5 works: $0.99, 10 works: $1.49, 20 works: $2.49, Unlimited works, paid once: $10.99
 - Requires an iPhone with iOS 17 or later. Menus in English and Korean.
 
@@ -27,7 +27,7 @@ Yes, writing and painting are free without limits. Your first two HD images are 
 Yes. English letters are set the way a brush writer would, with a large, heavy first letter and dry streaks.
 
 ### Can I print or sell what I make?
-Every picture you save is yours to print, share or use as you like.
+Every HD image is yours. Print it, share it, use it as you like.
 
 ### Does it collect my data?
 No. There is no account and no tracking. Your writing stays on your iPhone.
