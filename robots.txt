@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hellozulab.github.io/sitemap.xml
+Sitemap: https://mukink.com/sitemap.xml

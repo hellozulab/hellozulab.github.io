@@ -37,7 +37,7 @@ An iPhone with iOS 17 or later.
 
 ## Pages
 
-- [Home](https://hellozulab.github.io/)
-- [Help](https://hellozulab.github.io/support.html)
-- [Privacy](https://hellozulab.github.io/privacy.html)
-- [한국어](https://hellozulab.github.io/ko/)
+- [Home](https://mukink.com/)
+- [Help](https://mukink.com/support.html)
+- [Privacy](https://mukink.com/privacy.html)
+- [한국어](https://mukink.com/ko/)
