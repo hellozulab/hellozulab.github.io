@@ -1,14 +1,16 @@
 # Muk Ink
 
-> Feel the texture and spirit of brush and ink on your iPhone. Write English, Korean and Chinese calligraphy, and paint with ink that blooms in water. Free, no sign-up.
+> A digital ink painting and calligraphy app inspired by East Asian art. Flowing ink, expressive brushstrokes, rich colors. Free to create, no sign-up.
 
 Available on the App Store for iPhone: https://apps.apple.com/app/id6853330325 Contact: hello.zulab@gmail.com
+
+Topics: Korean calligraphy, Hangul calligraphy, Chinese calligraphy, East Asian calligraphy, brush calligraphy app, calligraphy art, ink art, brush art, digital ink art, ink painting app, ink wash painting, sumi-e, East Asian art, Korean art, K-Art, 서예, 수묵화
 
 ## Facts
 
 - Write 90 words in English, Korean Hangul or Chinese characters, each script with four lettering styles. There are also 18 short sentences in English and Korean, and room for words of your own.
 - Ink follows your brush, then drifts and settles in its own time. With five ways to spread and any color you like, every painting is one of a kind.
-- Writing and painting are free, with no subscription. What you pay for is the finished HD image, and the first two are free. Each is a PNG file of 2160×2700 pixels with no watermark, which prints clearly up to 7×9 inches (18×23 cm). A transparent version is included.
+- Writing and painting are free, with no subscription. What you pay for is the finished high-resolution image, and the first two are free. Each is a PNG file of 2160×2700 pixels with no watermark, which prints clearly up to 7×9 inches (18×23 cm). A transparent version is included.
 - Prices (US): First 2 works: Free, 5 works: $0.99, 10 works: $1.49, 20 works: $2.49, Unlimited works, paid once: $10.99
 - Requires an iPhone with iOS 17 or later; also runs on iPad. A full iPad version and an Android version are planned. Menus in English and Korean.
 
@@ -17,17 +19,23 @@ Available on the App Store for iPhone: https://apps.apple.com/app/id6853330325 C
 ### What is Muk Ink?
 Muk Ink is a calligraphy art app that carries the texture and spirit of brush and ink into digital form. Your strokes swell, thin and run dry as a real brush does, and ink spreads in water as you paint. "Muk" (먹) is the Korean word for ink.
 
+### Can I create ink paintings on my iPhone?
+Yes. Paint with your finger and the ink spreads as it would in water, in five different ways.
+
+### Can I paint in color?
+Yes. Use black ink or any color you like.
+
 ### Do I need to know calligraphy, Korean or Chinese?
 No. Watch the brush write each word first, then follow the white shape with your finger. The meaning is always shown in your language.
 
 ### Is Muk Ink free?
-Yes, writing and painting are free without limits. Your first two HD images are free. After that you can buy more from $0.99, or unlimited HD images once for $10.99. There is no subscription.
+Yes, writing and painting are free without limits. Your first two high-resolution images are free. After that you can buy more from $0.99, or unlimited high-resolution images once for $10.99. There is no subscription.
 
 ### Does it work with English words?
 Yes. English letters are set the way a brush writer would, with a large, heavy first letter and dry streaks.
 
 ### Can I print or sell what I make?
-Every HD image is yours. Print it, share it, use it as you like.
+Every high-resolution image is yours. Print it, share it, use it as you like.
 
 ### Does it collect my data?
 No. There is no account and no tracking, and your work is never sent to us.
